@@ -1,0 +1,2 @@
+0002, Ron, Weasley, Mr, 1980
+0003, Hermione, Granger, Mrs, 1979
